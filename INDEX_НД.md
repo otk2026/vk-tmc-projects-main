@@ -3,10 +3,10 @@
 > Файл собирается автоматически: `python3 tools/check_repo.py --index`. Вручную не править — пересобрать после добавления или удаления НД.
 > Для каждого документа — где лежит оригинал (PDF) и текстовая версия (.md). Нормы брать по оригиналу; текстовая версия — для поиска.
 > Один и тот же НД может лежать в нескольких проектах — это копии одного файла; открывать любую.
-Всего документов: **73**.
+Всего документов: **75**.
 
 
-## ГОСТ (50)
+## ГОСТ (52)
 
 | НД | Оригинал (PDF) | Текстовая версия (.md) |
 |---|---|---|
@@ -22,6 +22,7 @@
 | ГОСТ 3845-2017 | `fittings-flanges/originals/ГОСТ 3845-2017.pdf`<br>`pipes/originals/ГОСТ 3845-2017.pdf` | `fittings-flanges/docs/05_НД_трубы_и_трубная_заготовка/ГОСТ 3845-2017.md`<br>`pipes/docs/03_ГОСТ_на_трубы/ГОСТ 3845-2017.md` |
 | ГОСТ 4543-2016 | `fittings-flanges/originals/ГОСТ 4543-2016.pdf`<br>`metalloprokat/originals/ГОСТ 4543-2016.pdf`<br>`pipes/originals/ГОСТ 4543-2016.pdf` | `fittings-flanges/docs/06_НД_стали_прокат_поковки/ГОСТ 4543-2016.md`<br>`metalloprokat/docs/04_ГОСТ_на_прокат_и_сталь/ГОСТ 4543-2016.md`<br>`pipes/docs/04_ГОСТ_на_сталь_и_прокат/ГОСТ 4543-2016.md` |
 | ГОСТ 5520-2017 | `fittings-flanges/originals/ГОСТ 5520-2017.pdf`<br>`metalloprokat/originals/ГОСТ 5520-2017.pdf` | `fittings-flanges/docs/06_НД_стали_прокат_поковки/ГОСТ 5520-2017.md`<br>`metalloprokat/docs/04_ГОСТ_на_прокат_и_сталь/ГОСТ 5520-2017.md` |
+| ГОСТ 5582-75 | `metalloprokat/originals/ГОСТ 5582-75.pdf` | `metalloprokat/docs/04_ГОСТ_на_прокат_и_сталь/ГОСТ 5582-75.md` |
 | ГОСТ 5632-2014 | `fittings-flanges/originals/ГОСТ 5632-2014.pdf`<br>`metalloprokat/originals/ГОСТ 5632-2014.pdf`<br>`pipes/originals/ГОСТ 5632-2014.pdf` | `fittings-flanges/docs/06_НД_стали_прокат_поковки/ГОСТ 5632-2014.md`<br>`metalloprokat/docs/04_ГОСТ_на_прокат_и_сталь/ГОСТ 5632-2014.md`<br>`pipes/docs/04_ГОСТ_на_сталь_и_прокат/ГОСТ 5632-2014.md` |
 | ГОСТ 5949-2018 | `fittings-flanges/originals/ГОСТ 5949-2018.pdf`<br>`metalloprokat/originals/ГОСТ 5949-2018.pdf` | `fittings-flanges/docs/06_НД_стали_прокат_поковки/ГОСТ 5949-2018.md`<br>`metalloprokat/docs/04_ГОСТ_на_прокат_и_сталь/ГОСТ 5949-2018.md` |
 | ГОСТ 6533-78 | `fittings-flanges/originals/ГОСТ 6533-78.pdf` | `fittings-flanges/docs/04_НД_фланцы_и_заглушки/ГОСТ 6533-78.md` |
@@ -48,6 +49,7 @@
 | ГОСТ 17380-2001 | `fittings-flanges/originals/ГОСТ 17380-2001.pdf`<br>`krk-cards/originals/ГОСТ_17380-2001.pdf` | `fittings-flanges/docs/03_НД_детали_трубопроводов/ГОСТ 17380-2001.md`<br>`krk-cards/docs/05_ГОСТ-детали-трубопроводов/ГОСТ_17380-2001.md` |
 | ГОСТ 19281-2014 | `fittings-flanges/originals/ГОСТ 19281-2014.pdf`<br>`metalloprokat/originals/ГОСТ 19281-2014.pdf`<br>`pipes/originals/ГОСТ 19281-2014.pdf` | `fittings-flanges/docs/06_НД_стали_прокат_поковки/ГОСТ 19281-2014.md`<br>`metalloprokat/docs/04_ГОСТ_на_прокат_и_сталь/ГОСТ 19281-2014.md`<br>`pipes/docs/04_ГОСТ_на_сталь_и_прокат/ГОСТ 19281-2014.md` |
 | ГОСТ 19903-2015 | `fittings-flanges/originals/ГОСТ 19903-2015.pdf`<br>`krk-cards/originals/ГОСТ_19903-2015.pdf`<br>`metalloprokat/originals/ГОСТ 19903-2015.pdf` | `fittings-flanges/docs/06_НД_стали_прокат_поковки/ГОСТ 19903-2015.md`<br>`krk-cards/docs/09_ГОСТ-сортамент-проката/ГОСТ_19903-2015.md`<br>`metalloprokat/docs/03_ГОСТ_на_сортамент/ГОСТ 19903-2015.md` |
+| ГОСТ 19904-90 | `metalloprokat/originals/ГОСТ 19904-90.pdf` | `metalloprokat/docs/03_ГОСТ_на_сортамент/ГОСТ 19904-90.md` |
 | ГОСТ 20295-85 | `krk-cards/originals/ГОСТ_20295-85.pdf`<br>`pipes/originals/ГОСТ 20295-85.pdf` | `krk-cards/docs/06_ГОСТ-трубы/ГОСТ_20295-85.md`<br>`pipes/docs/03_ГОСТ_на_трубы/ГОСТ 20295-85.md` |
 | ГОСТ 21120-75 | `fittings-flanges/originals/ГОСТ 21120-75.pdf`<br>`metalloprokat/originals/ГОСТ 21120-75.pdf` | `fittings-flanges/docs/07_НД_неразрушающий_контроль/ГОСТ 21120-75.md`<br>`metalloprokat/docs/05_ГОСТ_на_неразрушающий_контроль/ГОСТ 21120-75.md` |
 | ГОСТ 22727-88 | `fittings-flanges/originals/ГОСТ 22727-88.pdf`<br>`metalloprokat/originals/ГОСТ 22727-88.pdf` | `fittings-flanges/docs/07_НД_неразрушающий_контроль/ГОСТ 22727-88.md`<br>`metalloprokat/docs/05_ГОСТ_на_неразрушающий_контроль/ГОСТ 22727-88.md` |
